@@ -1,50 +1,48 @@
- 	<table>
-<tr><td>it_IT/app/.htaccess</td><td>0%</td></tr>
-</table>
-	it_IT/app/code/Magento/AdminNotification/i18n/it_IT.csv
-	it_IT/app/code/Magento/Authorizenet/i18n/it_IT.csv
-	it_IT/app/code/Magento/Backend/i18n/it_IT.csv
-	it_IT/app/code/Magento/Backup/i18n/it_IT.csv
-	it_IT/app/code/Magento/Bundle/i18n/it_IT.csv
-	it_IT/app/code/Magento/Captcha/i18n/it_IT.csv
-	it_IT/app/code/Magento/Catalog/i18n/it_IT.csv
-	it_IT/app/code/Magento/CatalogImportExport/i18n/it_IT.csv
-	it_IT/app/code/Magento/CatalogInventory/i18n/it_IT.csv
-	it_IT/app/code/Magento/CatalogRule/i18n/it_IT.csv
-	it_IT/app/code/Magento/CatalogSearch/i18n/it_IT.csv
-	it_IT/app/code/Magento/Centinel/i18n/it_IT.csv
-	it_IT/app/code/Magento/Checkout/i18n/it_IT.csv
-	it_IT/app/code/Magento/CheckoutAgreements/i18n/it_IT.csv
-	it_IT/app/code/Magento/Cms/i18n/it_IT.csv
-	it_IT/app/code/Magento/ConfigurableProduct/i18n/it_IT.csv
-	it_IT/app/code/Magento/Contact/i18n/it_IT.csv
-	it_IT/app/code/Magento/Core/i18n/it_IT.csv
-	it_IT/app/code/Magento/Cron/i18n/it_IT.csv
-	it_IT/app/code/Magento/CurrencySymbol/i18n/it_IT.csv
-	it_IT/app/code/Magento/Customer/i18n/it_IT.csv
-	it_IT/app/code/Magento/CustomerImportExport/i18n/it_IT.csv
-	it_IT/app/code/Magento/DesignEditor/i18n/it_IT.csv
-	it_IT/app/code/Magento/Dhl/i18n/it_IT.csv
-	it_IT/app/code/Magento/Directory/i18n/it_IT.csv
-	it_IT/app/code/Magento/Downloadable/i18n/it_IT.csv
-	it_IT/app/code/Magento/Eav/i18n/it_IT.csv
-	it_IT/app/code/Magento/Email/i18n/it_IT.csv
-	it_IT/app/code/Magento/Fedex/i18n/it_IT.csv
-	it_IT/app/code/Magento/GiftMessage/i18n/it_IT.csv
-	it_IT/app/code/Magento/GoogleAdwords/i18n/it_IT.csv
-	it_IT/app/code/Magento/GoogleAnalytics/i18n/it_IT.csv
-	it_IT/app/code/Magento/GoogleOptimizer/i18n/it_IT.csv
-	it_IT/app/code/Magento/GoogleShopping/i18n/it_IT.csv
-	it_IT/app/code/Magento/GroupedProduct/i18n/it_IT.csv
-	it_IT/app/code/Magento/ImportExport/i18n/it_IT.csv
-	it_IT/app/code/Magento/Indexer/i18n/it_IT.csv
-	it_IT/app/code/Magento/Integration/i18n/it_IT.csv
-	it_IT/app/code/Magento/LayeredNavigation/i18n/it_IT.csv
-	it_IT/app/code/Magento/Log/i18n/it_IT.csv
-	it_IT/app/code/Magento/Multishipping/i18n/it_IT.csv
-	it_IT/app/code/Magento/Newsletter/i18n/it_IT.csv
-	it_IT/app/code/Magento/OfflinePayments/i18n/it_IT.csv
-	it_IT/app/code/Magento/OfflineShipping/i18n/it_IT.csv
-	it_IT/app/code/Magento/Ogone/i18n/it_IT.csv
-	it_IT/app/code/Magento/PageCache/i18n/it_IT.csv
-	it_IT/app/code/Magento/PayPalRecurringPayment/i18n/it_IT.csv
+ 
+	it_IT/app/code/Magento/AdminNotification/i18n/it_IT.csv   ----- > 98%
+	it_IT/app/code/Magento/Authorizenet/i18n/it_IT.csv ----- > 98%
+	it_IT/app/code/Magento/Backend/i18n/it_IT.csv ----- > 50%
+	it_IT/app/code/Magento/Backup/i18n/it_IT.csv ----- > 98%
+	it_IT/app/code/Magento/Bundle/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/Captcha/i18n/it_IT.csv ----- > 98%
+	it_IT/app/code/Magento/Catalog/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/CatalogImportExport/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/CatalogInventory/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/CatalogRule/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/CatalogSearch/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/Centinel/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/Checkout/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/CheckoutAgreements/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/Cms/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/ConfigurableProduct/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/Contact/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/Core/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/Cron/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/CurrencySymbol/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/Customer/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/CustomerImportExport/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/DesignEditor/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/Dhl/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/Directory/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/Downloadable/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/Eav/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/Email/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/Fedex/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/GiftMessage/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/GoogleAdwords/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/GoogleAnalytics/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/GoogleOptimizer/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/GoogleShopping/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/GroupedProduct/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/ImportExport/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/Indexer/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/Integration/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/LayeredNavigation/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/Log/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/Multishipping/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/Newsletter/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/OfflinePayments/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/OfflineShipping/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/Ogone/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/PageCache/i18n/it_IT.csv ----- > 0%
+	it_IT/app/code/Magento/PayPalRecurringPayment/i18n/it_IT.csv ----- > 0%
