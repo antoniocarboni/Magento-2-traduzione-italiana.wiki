@@ -14,9 +14,9 @@
 * Maintenance Mode -> Modalità Manutenzione
 * major -> principale
 * minor -> secondaria
-*** Media Storage -> ??**
+* **Media Storage -> _Da rivedere_**
 * Remove -> Rimuovi
-**_* Renderer ???_**
+* **Renderer -> _Da rivedere_**
 * Store -> Negozio
 * Store View -> Vista Negozio
 * Submit -> Invia?
