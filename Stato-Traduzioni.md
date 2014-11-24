@@ -46,21 +46,25 @@
 	it_IT/app/code/Magento/Ogone/i18n/it_IT.csv ------------------- > 0%
 	it_IT/app/code/Magento/PageCache/i18n/it_IT.csv --------------- > 0%
 	it_IT/app/code/Magento/PayPalRecurringPayment/i18n/it_IT.csv -- > 0%
-it_IT/app/code/Magento/Persistent/i18n/it_IT.csv --------------- > 0%
-it_IT/app/code/Magento/ProductAlert/i18n/it_IT.csv --------------- > 0%
-it_IT/app/code/Magento/RecurringPayment/i18n/it_IT.csv --------------- > 0%
-it_IT/app/code/Magento/Reports/i18n/it_IT.csv --------------- > 0%
-it_IT/app/code/Magento/Review/i18n/it_IT.csv --------------- > 0%
-it_IT/app/code/Magento/RSS/i18n/it_IT.csv --------------- > 0%
-it_IT/app/code/Magento/Rule/i18n/it_IT.csv --------------- > 0%
-it_IT/app/code/Magento/Sales/i18n/it_IT.csv --------------- > 0%
-it_IT/app/code/Magento/SalesRule/i18n/it_IT.csv --------------- > 0%
-it_IT/app/code/Magento/PageCache/i18n/it_IT.csv --------------- > 0%
-it_IT/app/code/Magento/PageCache/i18n/it_IT.csv --------------- > 0%
-it_IT/app/code/Magento/PageCache/i18n/it_IT.csv --------------- > 0%
-it_IT/app/code/Magento/PageCache/i18n/it_IT.csv --------------- > 0%
-it_IT/app/code/Magento/PageCache/i18n/it_IT.csv --------------- > 0%
-it_IT/app/code/Magento/PageCache/i18n/it_IT.csv --------------- > 0%
-it_IT/app/code/Magento/PageCache/i18n/it_IT.csv --------------- > 0%
-it_IT/app/code/Magento/PageCache/i18n/it_IT.csv --------------- > 0%
-it_IT/app/code/Magento/PageCache/i18n/it_IT.csv --------------- > 0%
+	it_IT/app/code/Magento/Persistent/i18n/it_IT.csv -------------- > 0%
+	it_IT/app/code/Magento/ProductAlert/i18n/it_IT.csv ------------ > 0%
+	it_IT/app/code/Magento/RecurringPayment/i18n/it_IT.csv -------- > 0%
+	it_IT/app/code/Magento/Reports/i18n/it_IT.csv ----------------- > 0%
+	it_IT/app/code/Magento/Review/i18n/it_IT.csv ------------------ > 0%
+	it_IT/app/code/Magento/Rss/i18n/it_IT.csv --------------------- > 0%
+	it_IT/app/code/Magento/Rule/i18n/it_IT.csv -------------------- > 0%
+	it_IT/app/code/Magento/Sales/i18n/it_IT.csv ------------------- > 0%
+	it_IT/app/code/Magento/SalesRule/i18n/it_IT.csv --------------- > 0%
+	t_IT/app/code/Magento/SendFriend/i18n/it_IT.csv --------------- > 0%
+	it_IT/app/code/Magento/PageCache/i18n/it_IT.csv --------------- > 0%
+	it_IT/app/code/Magento/Shipping/i18n/it_IT.csv ---------------- > 0%
+	it_IT/app/code/Magento/Sitemap/i18n/it_IT.csv ----------------- > 0%
+	it_IT/app/code/Magento/Store/i18n/it_IT.csv ------------------- > 0%
+	it_IT/app/code/Magento/Tax/i18n/it_IT.csv --------------------- > 0%
+	it_IT/app/code/Magento/UPS/i18n/it_IT.csv --------------------- > 0%
+	it_IT/app/code/Magento/UrlRewrite/i18n/it_IT.csv -------------- > 0%
+	it_IT/app/code/Magento/Usps/i18n/it_IT.csv -------------------- > 0%
+	it_IT/app/code/Magento/Webapi/i18n/it_IT.csv ------------------ > 0%
+	it_IT/app/code/Magento/Weee/i18n/it_IT.csv -------------------- > 0%
+	it_IT/app/code/Magento/Widget/i18n/it_IT.csv ------------------ > 0%
+	it_IT/app/code/Magento/Wishlist/i18n/it_IT.csv ---------------- > 0%
