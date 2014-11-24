@@ -1,3 +1,4 @@
+* Amount -> Importo
 * Base Secure URL -> Base URL Sicuro
 * Base Unsecure URL -> Base URL Non Sicuro
 * Cache Types -> Tipi di Cache
@@ -7,6 +8,7 @@
 * Delete -> Elimina
 * Global -> Globale
 * Index -> Indice
++ Items -> Elementi
 * Layout -> Layout
 * Log -> Log
 * Maintenance Mode -> Modalità Manutenzione
