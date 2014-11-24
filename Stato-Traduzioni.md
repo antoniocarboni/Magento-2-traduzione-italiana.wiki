@@ -1,6 +1,6 @@
  	<table>
 <tr><td>it_IT/app/.htaccess</td><td>0%</td></tr>
-</table
+</table>
 	it_IT/app/code/Magento/AdminNotification/i18n/it_IT.csv
 	it_IT/app/code/Magento/Authorizenet/i18n/it_IT.csv
 	it_IT/app/code/Magento/Backend/i18n/it_IT.csv
