@@ -57,3 +57,10 @@ it_IT/app/code/Magento/Sales/i18n/it_IT.csv --------------- > 0%
 it_IT/app/code/Magento/SalesRule/i18n/it_IT.csv --------------- > 0%
 it_IT/app/code/Magento/PageCache/i18n/it_IT.csv --------------- > 0%
 it_IT/app/code/Magento/PageCache/i18n/it_IT.csv --------------- > 0%
+it_IT/app/code/Magento/PageCache/i18n/it_IT.csv --------------- > 0%
+it_IT/app/code/Magento/PageCache/i18n/it_IT.csv --------------- > 0%
+it_IT/app/code/Magento/PageCache/i18n/it_IT.csv --------------- > 0%
+it_IT/app/code/Magento/PageCache/i18n/it_IT.csv --------------- > 0%
+it_IT/app/code/Magento/PageCache/i18n/it_IT.csv --------------- > 0%
+it_IT/app/code/Magento/PageCache/i18n/it_IT.csv --------------- > 0%
+it_IT/app/code/Magento/PageCache/i18n/it_IT.csv --------------- > 0%
