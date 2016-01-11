@@ -1,5 +1,23 @@
 # Magento-2-traduzione-italiana
 
+
+==== NEWS 2016 ====
+
+La traduzione ufficiale è per ora gestita tramite il servizio Crowdin:
+
+https://crowdin.com/project/magento-2/it
+
+
+
+
+
+
+
+
+
+
+
+
 La traduzione italiana di Magento è formata da 76 csv di traduzione separati per moduli.
 
 Di seguito verranno ricapitolate le voci e le terminologie da adottare e mantenere coerenti in tutta la traduzione.
