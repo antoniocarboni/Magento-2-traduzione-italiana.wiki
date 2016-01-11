@@ -8,6 +8,20 @@
 ### **https://crowdin.com/project/magento-2/it**
 
 
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+
 
 
 
