@@ -6,29 +6,14 @@
 ### **La traduzione ufficiale è per ora gestita tramite il servizio Crowdin:**
 
 ### **https://crowdin.com/project/magento-2/it**
-
-
-|.
-|.
-|.
-|.
-|.
-|.
-|.
-|.
-|.
-|.
-|.
-|.
-|.
-.
-.
-
-
-
-
-
-
+===
+===
+===
+===
+===
+===
+===
+===
 
 
 
