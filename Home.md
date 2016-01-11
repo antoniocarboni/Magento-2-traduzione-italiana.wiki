@@ -1,11 +1,11 @@
 # Magento-2-traduzione-italiana
 
 
-==== NEWS 2016 ====
+# ==== NEWS 2016 ====
 
-La traduzione ufficiale è per ora gestita tramite il servizio Crowdin:
+### **La traduzione ufficiale è per ora gestita tramite il servizio Crowdin:**
 
-https://crowdin.com/project/magento-2/it
+### **https://crowdin.com/project/magento-2/it**
 
 
 
